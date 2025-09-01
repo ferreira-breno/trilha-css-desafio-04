@@ -1,0 +1,169 @@
+/* RESET E VARIÁVEIS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --cor-primaria: #FFF;
+  --cor-secundaria: #e7e6e6;
+  --cor-terciaria: #23272A;
+  --cor-botao-claro: #FFF;
+  --cor-botao-escuro: #23272A;
+  --cor-texto-claro: #FFF;
+  --cor-texto-escuro: #23272A;
+  --fonte-titulo: 'Luckiest Guy', cursive;
+  --fonte-texto: 'Open Sans', sans-serif;
+}
+
+body, html {
+  font-family: var(--fonte-texto);
+  background-color: var(--cor-primaria);
+  color: var(--cor-texto-escuro);
+}
+
+/* HEADER */
+.header-container {
+  height: 560px;
+  padding: 100px 20px;
+  background: url('../imagens/banner.png') no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.header-container .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.header-container h1 {
+  font-family: var(--fonte-titulo);
+  font-size: 3.5rem;
+  color: var(--cor-texto-claro);
+}
+
+.header-container h2 {
+  font-size: 1.2rem;
+  max-width: 700px;
+  color: var(--cor-texto-claro);
+  line-height: 1.5em;
+}
+
+.area-btn {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn {
+  padding: 12px 24px;
+  border-radius: 28px;
+  text-decoration: none;
+  font-size: 1rem;
+  cursor: pointer;
+  text-align: center;
+}
+
+.btn-of-course {
+  background-color: var(--cor-botao-claro);
+  color: var(--cor-texto-escuro);
+}
+
+.btn-dark {
+  background-color: var(--cor-botao-escuro);
+  color: var(--cor-texto-claro);
+}
+
+/* SEÇÕES */
+.content-section {
+  padding: 60px 20px;
+}
+
+.grey {
+  background-color: var(--cor-secundaria);
+}
+
+.content-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  max-width: 1024px;
+  margin: auto;
+  align-items: center;
+}
+
+.reverse {
+  flex-direction: row-reverse;
+}
+
+.box-img, .box-img-end {
+  flex: 1 1 50%;
+  overflow: hidden;
+}
+
+.box-img img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.box-text {
+  flex: 1 1 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 15px;
+}
+
+.box-text h3 {
+  font-family: var(--fonte-titulo);
+  font-size: 2rem;
+}
+
+.box-text p {
+  font-size: 1rem;
+  line-height: 1.5em;
+}
+
+/* FOOTER */
+.footer {
+  display: flex;
+  justify-content: center;
+  padding: 20px 0;
+  background-color: var(--cor-terciaria);
+}
+
+.footer .img-logo {
+  max-width: 230px;
+  max-height: 70px;
+}
+
+/* RESPONSIVIDADE */
+@media screen and (max-width: 768px) {
+  .content-box, .reverse {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .box-img, .box-text {
+    flex: 1 1 100%;
+  }
+
+  .header-container h1 {
+    font-size: 2.5rem;
+  }
+
+  .header-container h2 {
+    font-size: 1rem;
+  }
+
+  .box-text h3 {
+    font-size: 1.5rem;
+  }
+}
